@@ -36,7 +36,7 @@ th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--warn
 th { position: sticky; top: 0; background: #eef2f0; }
 .angka { text-align: right; }
 tbody tr { cursor: pointer; }
-tbody tr:hover, tbody tr:focus { background: #e3f1ed; outline: none; }
+tbody tr:hover, tbody tr:focus { background: #e3f1ed; outline: 2px solid #f2b705; outline-offset: -2px; }
 tbody tr.terpilih { background: #cfe8e1; }
 .pesan-kosong { padding: 12px; background: #fff6d6; border: 1px solid #e3c85a; border-radius: 6px; }
 .kaki { padding: 12px 20px 24px; font-size: 0.85rem; color: #45554f; }
